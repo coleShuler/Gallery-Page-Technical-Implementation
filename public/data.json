@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "title": "Red Sports Car", "image": "car1.jpg", "category": "Cars" },
+    { "title": "Classic Sneakers", "image": "shoes1.jpg", "category": "Shoes" },
+    { "title": "Streetwear Hoodie", "image": "clothes1.jpg", "category": "Clothes" },
+    { "title": "Abstract Painting", "image": "art1.jpg", "category": "Art" }
+  ]
+}
